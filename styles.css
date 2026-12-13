@@ -144,7 +144,7 @@
   /* ---------- EVENTOS ---------- */
   .event-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:760px;margin:0 auto}
   .event-card{margin:0}
-  .event-card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;
+  .event-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;
     border-radius:5px;border:1px solid var(--line);transition:border-color .3s var(--ease)}
   .event-card:hover img{border-color:rgba(252,191,73,.45)}
   .event-card figcaption{margin-top:12px;text-align:center;font-size:.9rem;color:var(--muted)}
