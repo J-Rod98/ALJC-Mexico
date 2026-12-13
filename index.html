@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+Sans:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=29">
+<link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
 
@@ -86,8 +86,55 @@
 <!-- ===== EVENTOS ===== -->
 <section class="block" id="eventos" style="background:var(--panel-2)">
   <div class="wrap">
+    <!-- Conferencia del Pacífico 2027 -->
     <div class="section-head reveal">
-      <span class="eyebrow" data-i18n="events.eyebrow">Próximo evento</span>
+      <span class="eyebrow" data-i18n="pac.eyebrow">Próximo evento</span>
+      <h2 data-i18n="pac.title">Conferencia del Pacífico 2027</h2>
+      <p class="pac-theme" data-i18n="pac.theme">«Unidos por el fuego»</p>
+    </div>
+
+    <div class="speaker-grid reveal">
+      <figure class="event-card speaker-card">
+        <img src="assets/pacifico-2027-juan-nunez.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — Rev. Juan Núñez" loading="lazy" width="720" height="1280">
+        <figcaption><strong>Rev. Juan Núñez</strong></figcaption>
+      </figure>
+      <figure class="event-card speaker-card">
+        <img src="assets/pacifico-2027-benjamin-rodriguez.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — Rev. Benjamín Rodríguez" loading="lazy" width="720" height="1280">
+        <figcaption><strong>Rev. Benjamín Rodríguez</strong></figcaption>
+      </figure>
+      <figure class="event-card speaker-card">
+        <img src="assets/pacifico-2027-edwin-sequeira.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — Rev. Edwin Sequeira" loading="lazy" width="720" height="1280">
+        <figcaption><strong>Rev. Edwin Sequeira</strong></figcaption>
+      </figure>
+      <figure class="event-card speaker-card">
+        <img src="assets/pacifico-2027-jesse-gamboa.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — Rev. Jesse Gamboa" loading="lazy" width="720" height="1280">
+        <figcaption><strong>Rev. Jesse Gamboa</strong></figcaption>
+      </figure>
+    </div>
+
+    <div class="event-details reveal">
+      <div class="event-block">
+        <h3 data-i18n="pac.infoTitle">Fecha y sede</h3>
+        <!-- TODO: agregar fecha, sede y registro cuando estén confirmados -->
+        <ul class="event-sched">
+          <li><span class="ev-day" data-i18n="pac.dateLbl">Fecha</span>
+            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
+          <li><span class="ev-day" data-i18n="pac.placeLbl">Sede</span>
+            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
+          <li><span class="ev-day" data-i18n="pac.regLbl">Registro</span>
+            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
+        </ul>
+      </div>
+      <div class="event-block">
+        <h3 data-i18n="events.speakers">Predicadores</h3>
+        <p class="event-speakers">Juan Núñez · Benjamín Rodríguez · Edwin Sequeira · Jesse Gamboa</p>
+      </div>
+    </div>
+
+    <!-- Conferencia Regional del Norte (Monterrey, nov 2026) -->
+    <div class="past-event">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="events.eyebrow">Evento reciente</span>
       <h2 data-i18n="events.title">Conferencia Regional del Norte</h2>
       <p data-i18n="events.p">20 y 21 de noviembre de 2026 — Monterrey, Nuevo León.</p>
     </div>
@@ -121,6 +168,7 @@
         <h3 data-i18n="events.speakers">Predicadores</h3>
         <p class="event-speakers">Peter Gray · Roberto Rodríguez · Eduardo Loera · Edwin Sequeira · Juan Núñez · Emilio García</p>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -318,6 +366,57 @@
       <img src="assets/event-08.jpg" alt="Graduación de líderes — ALJC México" loading="lazy">
     </div>
   </div>
+
+  <!-- Instituto Bíblico IPAM — pastores y líderes -->
+  <div class="wrap ipam-term">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="ipam.eyebrow">Instituto Bíblico IPAM · En línea</span>
+      <h2 data-i18n="ipam.title">Para pastores y líderes</h2>
+      <p data-i18n="ipam.p">Un instituto bíblico en línea de IPAM con ALJC México, para preparar a pastores y líderes en la Palabra de Dios.</p>
+    </div>
+
+    <div class="ipam-facts reveal">
+      <div class="ipam-fact"><span class="ev-day" data-i18n="ipam.startLbl">Inicio</span><b data-i18n="ipam.start">Lunes 18 de enero</b></div>
+      <div class="ipam-fact"><span class="ev-day" data-i18n="ipam.timeLbl">Horario</span><b>8:00 PM – 9:30 PM</b></div>
+      <div class="ipam-fact"><span class="ev-day" data-i18n="ipam.modeLbl">Modalidad</span><b data-i18n="ipam.mode">En línea</b></div>
+      <div class="ipam-fact"><span class="ev-day" data-i18n="ipam.forLbl">Dirigido a</span><b data-i18n="ipam.for">Pastores y líderes</b></div>
+    </div>
+
+    <div class="event-details reveal">
+      <div class="event-block">
+        <h3 data-i18n="ipam.teacherTitle">Maestro</h3>
+        <p class="ipam-teacher" data-i18n="ipam.teacher">Obispo Roberto Rodríguez</p>
+        <p class="event-speakers" data-i18n="ipam.cred">Licenciatura en Ciencias en Estudios Interdisciplinarios, Liberty University.<br>Áreas de estudio: teología y negocios.</p>
+      </div>
+      <div class="event-block">
+        <h3 data-i18n="ipam.coursesTitle">Cursos</h3>
+        <ul class="ipam-courses">
+          <li data-i18n="ipam.c1">Introducción a la Biblia</li>
+          <li data-i18n="ipam.c2">Doctrinas Bíblicas Fundamentales</li>
+          <li data-i18n="ipam.c3">Soteriología</li>
+          <li data-i18n="ipam.c4">Diseño Divino</li>
+          <li data-i18n="ipam.c5">Eclesiología</li>
+          <li data-i18n="ipam.c6">Génesis</li>
+          <li data-i18n="ipam.c7">Hechos</li>
+          <li data-i18n="ipam.c8">El Señor Nuestro Dios es Uno</li>
+          <li data-i18n="ipam.c9">Neumatología</li>
+          <li data-i18n="ipam.c10">Antropología</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ipam-flyers reveal">
+      <figure class="event-card">
+        <img src="assets/ipam-instituto-portada.jpg" alt="Instituto Bíblico IPAM en línea con ALJC México — inicia lunes 18 de enero, 8:00 PM a 9:30 PM, con el Obispo Roberto Rodríguez" loading="lazy" width="1080" height="1350">
+      </figure>
+      <figure class="event-card">
+        <img src="assets/ipam-instituto-cursos.jpg" alt="Cursos del Instituto Bíblico IPAM" loading="lazy" width="1080" height="1350">
+      </figure>
+      <figure class="event-card">
+        <img src="assets/ipam-instituto-pastores-lideres.jpg" alt="Instituto Bíblico IPAM — para pastores y líderes" loading="lazy" width="1080" height="1350">
+      </figure>
+    </div>
+  </div>
 </section>
 
 <!-- ===== DONAR ===== -->
@@ -501,6 +600,6 @@
 
 <script async src="https://www.instagram.com/embed.js"></script>
 <script src="mexico-geo.js?v=1"></script>
-<script src="script.js?v=32"></script>
+<script src="script.js?v=33"></script>
 </body>
 </html>
