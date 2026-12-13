@@ -167,9 +167,18 @@
   .pac-theme{font-family:'Alegreya',serif;font-style:italic;font-size:1.35rem;color:var(--gold)}
   .speaker-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
   .speaker-card img{aspect-ratio:9/16}
+  .pac-when{color:var(--muted);margin-top:8px}
+  .pac-flyers{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:640px;margin:0 auto}
+  .pac-sub{margin-top:24px}
+  .pac-days{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 32px}
+  .event-details.pac-sched{grid-template-columns:1fr}
+  .pac-speakers-title{font-size:1.25rem;margin:56px 0 20px}
   .past-event{margin-top:88px;padding-top:72px;border-top:1px solid var(--line)}
   @media(max-width:860px){
     .speaker-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+    .pac-flyers{gap:14px}
+    .pac-days{grid-template-columns:1fr}
+    .pac-speakers-title{margin-top:40px}
     .past-event{margin-top:64px;padding-top:56px}
   }
 

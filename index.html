@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Alegreya+Sans:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=34">
+<link rel="stylesheet" href="styles.css?v=35">
 </head>
 <body>
 
@@ -91,8 +91,66 @@
       <span class="eyebrow" data-i18n="pac.eyebrow">Próximo evento</span>
       <h2 data-i18n="pac.title">Conferencia del Pacífico 2027</h2>
       <p class="pac-theme" data-i18n="pac.theme">«Unidos por el fuego»</p>
+      <p class="pac-when" data-i18n="pac.when">12 al 14 de agosto de 2027 — Iglesia Renacimiento, Ensenada, Baja California. Hechos 2:1–4.</p>
     </div>
 
+    <div class="pac-flyers reveal">
+      <figure class="event-card speaker-card">
+        <img src="assets/pacifico-2027-cartel.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — 12 al 14 de agosto de 2027, Iglesia Renacimiento, Ensenada, B.C." loading="lazy" width="900" height="1600">
+        <figcaption><strong data-i18n="pac.posterCap">Conferencia del Pacífico 2027</strong></figcaption>
+      </figure>
+      <figure class="event-card speaker-card">
+        <img src="assets/pacifico-2027-horario.jpg" alt="Horario de la Conferencia del Pacífico 2027, 12 al 14 de agosto" loading="lazy" width="900" height="1600">
+        <figcaption><strong data-i18n="pac.schedCap">Horario</strong></figcaption>
+      </figure>
+    </div>
+
+    <div class="event-details reveal">
+      <div class="event-block">
+        <h3 data-i18n="pac.infoTitle">Fecha y sede</h3>
+        <ul class="event-sched">
+          <li><span class="ev-day" data-i18n="pac.dateLbl">Fecha</span>
+            <span class="ev-item" data-i18n="pac.date">12 al 14 de agosto de 2027</span></li>
+          <li><span class="ev-day" data-i18n="pac.placeLbl">Sede</span>
+            <span class="ev-item"><b>Iglesia Renacimiento</b></span>
+            <span class="ev-item">Calle 18 #780, Zona Centro, 22800 Ensenada, B.C.</span>
+            <span class="ev-item" data-i18n="pac.ref">Referencia: Calle 18 y Riveroll</span></li>
+          <li><span class="ev-day" data-i18n="pac.regLbl">Registro</span>
+            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
+        </ul>
+      </div>
+      <div class="event-block">
+        <h3 data-i18n="events.speakers">Predicadores</h3>
+        <p class="event-speakers">Juan Núñez · Benjamín Rodríguez · Edwin Sequeira · Jesse Gamboa</p>
+        <h3 class="pac-sub" data-i18n="pac.bishops">Obispos</h3>
+        <p class="event-speakers">Jonathan Vázquez · Peter Gray · Matthew Ball · Muncia Walls · Roberto Rodríguez</p>
+      </div>
+    </div>
+
+    <div class="event-details pac-sched reveal">
+      <div class="event-block">
+        <h3 data-i18n="pac.schedTitle">Horario</h3>
+        <ul class="event-sched pac-days">
+          <li><span class="ev-day" data-i18n="pac.d12">12 de agosto</span>
+            <span class="ev-item"><b>7:00 PM</b> <span data-i18n="pac.prayer">Oración</span></span>
+            <span class="ev-item"><b>7:30 PM</b> <span data-i18n="pac.general">Servicio General</span></span>
+          </li>
+          <li><span class="ev-day" data-i18n="pac.d13">13 de agosto</span>
+            <span class="ev-item"><b>9:00 AM – 12:00 PM</b> <span data-i18n="pac.leaders">Sesiones Líderes</span></span>
+            <span class="ev-item"><b>1:00 PM</b> <span data-i18n="pac.licenses">Ceremonia de entrega de licencias</span></span>
+            <span class="ev-item"><b>5:00 – 6:30 PM</b> <span data-i18n="pac.meal">Comida Gratis</span></span>
+            <span class="ev-item"><b>6:30 PM</b> <span data-i18n="pac.prayer">Oración</span></span>
+            <span class="ev-item"><b>7:00 PM</b> <span data-i18n="pac.general">Servicio General</span></span>
+          </li>
+          <li><span class="ev-day" data-i18n="pac.d14">14 de agosto</span>
+            <span class="ev-item"><b>2:30 PM</b> <span data-i18n="pac.prayer">Oración</span></span>
+            <span class="ev-item"><b>3:00 PM</b> <span data-i18n="pac.general">Servicio General</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="pac-speakers-title reveal" data-i18n="pac.speakersTitle">Predicadores</h3>
     <div class="speaker-grid reveal">
       <figure class="event-card speaker-card">
         <img src="assets/pacifico-2027-juan-nunez.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — Rev. Juan Núñez" loading="lazy" width="720" height="1280">
@@ -110,25 +168,6 @@
         <img src="assets/pacifico-2027-jesse-gamboa.jpg" alt="Conferencia del Pacífico 2027, Unidos por el fuego — Rev. Jesse Gamboa" loading="lazy" width="720" height="1280">
         <figcaption><strong>Rev. Jesse Gamboa</strong></figcaption>
       </figure>
-    </div>
-
-    <div class="event-details reveal">
-      <div class="event-block">
-        <h3 data-i18n="pac.infoTitle">Fecha y sede</h3>
-        <!-- TODO: agregar fecha, sede y registro cuando estén confirmados -->
-        <ul class="event-sched">
-          <li><span class="ev-day" data-i18n="pac.dateLbl">Fecha</span>
-            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
-          <li><span class="ev-day" data-i18n="pac.placeLbl">Sede</span>
-            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
-          <li><span class="ev-day" data-i18n="pac.regLbl">Registro</span>
-            <span class="ev-item" data-i18n="pac.soon">Próximamente</span></li>
-        </ul>
-      </div>
-      <div class="event-block">
-        <h3 data-i18n="events.speakers">Predicadores</h3>
-        <p class="event-speakers">Juan Núñez · Benjamín Rodríguez · Edwin Sequeira · Jesse Gamboa</p>
-      </div>
     </div>
 
     <!-- Conferencia Regional del Norte (Monterrey, nov 2026) -->
@@ -600,6 +639,6 @@
 
 <script async src="https://www.instagram.com/embed.js"></script>
 <script src="mexico-geo.js?v=1"></script>
-<script src="script.js?v=33"></script>
+<script src="script.js?v=35"></script>
 </body>
 </html>
